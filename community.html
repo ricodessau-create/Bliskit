@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Community | Bliskit &amp; SadHarlequin</title>
+<meta name="description" content="Forum, Gästebuch, Galerie, Alben von Freunden und der Runen-Umwandler.">
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#121a1c">
+<link rel="stylesheet" href="css/style.css">
+<script src="js/daten.js" defer></script>
+<script src="js/main.js" defer></script>
+</head>
+<body>
+<a class="sprung" href="#inhalt">Zum Inhalt</a>
+<div class="entwurf"><p>Gestaltungsentwurf von RicoDessau, nicht die offizielle Seite.</p><button type="button" id="live-schalter">Live-Ansicht zeigen</button></div>
+<header class="kopf">
+<a class="marke" href="index.html">Bliskit &amp; SadHarlequin</a>
+<button type="button" class="burger" aria-expanded="false" aria-controls="menue">Menü</button>
+<nav id="menue" aria-label="Hauptmenü"><ul><li><a href="musik.html">Musik</a></li><li><a href="live.html">Live</a></li><li><a href="charts.html">Charts</a></li><li><a href="community.html" aria-current=page>Community</a></li><li><a href="ueber-uns.html">Über uns</a></li></ul></nav>
+</header>
+<main id="inhalt">
+<section class="block seite"><h1>Community</h1><p>Redet mit, schaut euch um oder schreibt euren Namen in Runen.</p>
+<ul class="wege"><li><a href="https://bliskit-sadharlequin.de/forum/"><strong>Forum</strong><span>Austausch rund um KI-Musik. Mitlesen geht ohne Konto.</span></a></li><li><a href="https://bliskit-sadharlequin.de/#gaestebuch"><strong>Gästebuch</strong><span>Gruß, Meinung oder Anregung hinterlassen</span></a></li><li><a href="https://bliskit-sadharlequin.de/#galerie"><strong>Galerie</strong><span>Bilder rund um die Projekte</span></a></li><li><a href="https://bliskit-sadharlequin.de/#freunde"><strong>Alben von Freunden</strong><span>Musik von befreundeten Künstlern</span></a></li></ul></section>
+<section class="block umwandler"><h2>Runen-Umwandler</h2><p>Schreibt im älteren Futhark. Manche Runen stehen für mehrere Laute.</p>
+<label>Dein Text<input id="runen-ein" maxlength="60" value="Skål"></label><output id="runen-aus" for="runen-ein"></output><button type="button" class="knopf still" id="runen-kopie">Runen kopieren</button><p class="meldung" id="kopie" role="status"></p></section>
+</main>
+<footer class="fuss">
+<p>Euch gefällt die Musik? <a href="https://bliskit-sadharlequin.de/mediathek/#media-support">Projekt freiwillig unterstützen</a></p>
+<p><a href="https://bliskit-sadharlequin.de/impressum">Impressum</a> <a href="https://bliskit-sadharlequin.de/datenschutz">Datenschutz</a></p>
+</footer>
+</body>
+</html>

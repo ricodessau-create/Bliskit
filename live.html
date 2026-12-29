@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Live | Bliskit &amp; SadHarlequin</title>
+<meta name="description" content="Wünsch dir einen Song fürs TikTok-Live von Bliskit und sieh, was läuft und was schon lief.">
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#121a1c">
+<link rel="stylesheet" href="css/style.css">
+<script src="js/daten.js" defer></script>
+<script src="js/main.js" defer></script>
+</head>
+<body>
+<a class="sprung" href="#inhalt">Zum Inhalt</a>
+<div class="entwurf"><p>Gestaltungsentwurf von RicoDessau, nicht die offizielle Seite.</p><button type="button" id="live-schalter">Live-Ansicht zeigen</button></div>
+<header class="kopf">
+<a class="marke" href="index.html">Bliskit &amp; SadHarlequin</a>
+<button type="button" class="burger" aria-expanded="false" aria-controls="menue">Menü</button>
+<nav id="menue" aria-label="Hauptmenü"><ul><li><a href="musik.html">Musik</a></li><li><a href="live.html" aria-current=page>Live</a></li><li><a href="charts.html">Charts</a></li><li><a href="community.html">Community</a></li><li><a href="ueber-uns.html">Über uns</a></li></ul></nav>
+</header>
+<main id="inhalt">
+<section class="block seite zweispaltig">
+<div><h1>Song wünschen</h1>
+<p class="nur-live">Gerade läuft: <strong class="js-jetzt"></strong></p>
+<p class="nur-nicht-live">Nächstes Live: <strong class="js-termin"></strong></p>
+<p>Maximal zwei Wünsche pro Person und zwei pro Künstler gleichzeitig.</p>
+<form id="wunsch" novalidate>
+<label>TikTok-Name<input name="tiktok" required placeholder="@deinname" autocomplete="off"><small>Sieht nur die Moderation.</small></label>
+<div class="paar"><label>Songtitel<input name="titel" required></label><label>Künstler<input name="kuenstler" required></label></div>
+<label>Quelle<select name="quelle"><option>Spotify</option><option>Suno</option><option>Mureka</option><option>YouTube</option><option value="datei">MP3 oder WAV</option></select></label>
+<label id="feld-link">Songlink<input name="link" type="url" required placeholder="https://"></label>
+<label id="feld-datei" hidden>Audiodatei<input name="datei" type="file" accept=".mp3,.wav"></label>
+<fieldset><legend>Sollen die Zuschauer deinen Song bewerten?</legend>
+<label class="wahl"><input type="radio" name="voting" value="ja" required><span>Ja</span></label><label class="wahl"><input type="radio" name="voting" value="nein"><span>Nein</span></label>
+<small>Bei „Ja“ stimmst du zu, dass Songtitel, Künstlername und Ergebnis öffentlich in den Skaldencharts stehen, bei guter Platzierung auch in der ewigen Bestenliste. Widerruf jederzeit per E-Mail.</small></fieldset>
+<div class="regeln"><h2>Was gespielt wird</h2><ul><li>Nur eigene Songs oder Songs, die der Künstler und alle Rechteinhaber fürs Live freigegeben haben</li><li>Nichts stark Politisches</li><li>Nichts sexuell Explizites, nichts Gewaltverherrlichendes</li></ul></div>
+<label class="haken"><input type="checkbox" name="regeln" required><span>Ich halte die Regeln ein und habe die nötigen Rechte.</span></label>
+<button class="knopf">Wunsch abschicken</button><p class="meldung" id="wunsch-meldung" role="status"></p>
+</form></div>
+<div><section class="nur-live"><h2>Als Nächstes</h2><ol class="liste" id="playlist"></ol></section>
+<details><summary>Bereits gespielt</summary><ul class="liste" id="gespielt"></ul></details>
+<p>Ältere Sendungen findest du im <a href="https://bliskit-sadharlequin.de/archiv/">Live-Archiv</a>.</p></div>
+</section>
+</main>
+<footer class="fuss">
+<p>Euch gefällt die Musik? <a href="https://bliskit-sadharlequin.de/mediathek/#media-support">Projekt freiwillig unterstützen</a></p>
+<p><a href="https://bliskit-sadharlequin.de/impressum">Impressum</a> <a href="https://bliskit-sadharlequin.de/datenschutz">Datenschutz</a></p>
+</footer>
+</body>
+</html>

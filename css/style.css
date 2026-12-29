@@ -1,0 +1,154 @@
+@font-face{font-family:"Grenze Gotisch";src:url(../fonts/grenze-gotisch-latin-600-normal.woff2) format("woff2");font-weight:600;font-display:swap}
+@font-face{font-family:"Alegreya Sans";src:url(../fonts/alegreya-sans-latin-400-normal.woff2) format("woff2");font-weight:400;font-display:swap}
+@font-face{font-family:"Alegreya Sans";src:url(../fonts/alegreya-sans-latin-700-normal.woff2) format("woff2");font-weight:700;font-display:swap}
+
+:root{
+  --nacht:#121a1c; --schiefer:#1d292b; --linie:#4a5a5b;
+  --knochen:#f0e9dc; --nebel:#b9c1bb; --bernstein:#e9b872; --rose:#c2415f;
+  --rand:clamp(1.1rem,5vw,4rem);
+  color-scheme:dark;
+}
+*{box-sizing:border-box}
+[hidden]{display:none!important}
+html{scroll-padding-top:1rem}
+body{margin:0;background:var(--nacht);color:var(--knochen);font:400 1.15rem/1.5 "Alegreya Sans",sans-serif;overflow-wrap:break-word}
+h1,h2,.marke,.cover text{font-family:"Grenze Gotisch",serif;font-weight:600}
+h1{font-size:clamp(3rem,9vw,5.5rem);line-height:.9;margin:0 0 1rem}
+h2{font-size:2.1rem;line-height:1.05;margin:0 0 .7rem}
+p{margin:0 0 1rem;max-width:62ch}
+a{color:var(--bernstein);text-underline-offset:.18em}
+:focus-visible{outline:3px solid var(--bernstein);outline-offset:3px}
+small{display:block;color:var(--nebel);font-size:1rem;font-weight:400}
+.sprung{position:absolute;left:-999rem}
+.sprung:focus{left:1rem;top:1rem;z-index:9;background:var(--nacht);padding:.6rem 1rem}
+
+.entwurf{display:flex;flex-wrap:wrap;gap:.3rem 1.2rem;align-items:center;justify-content:space-between;padding:.35rem var(--rand);background:var(--knochen);color:var(--nacht);font-size:1rem}
+.entwurf p{margin:0}
+.entwurf button{font:inherit;font-weight:700;min-height:44px;background:none;border:0;padding:0;color:inherit;text-decoration:underline;cursor:pointer}
+.entwurf :focus-visible{outline-color:var(--nacht)}
+
+.kopf{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:0 2rem;padding:.6rem var(--rand)}
+.marke{font-size:1.6rem;color:var(--knochen);text-decoration:none;padding:.4rem 0}
+.kopf ul{display:flex;gap:1.8rem;list-style:none;margin:0;padding:0}
+.kopf nav a{display:block;padding:.6rem 0;color:var(--knochen);text-decoration:none;font-weight:700;border-bottom:3px solid transparent}
+.kopf nav a:hover,.kopf nav a[aria-current]{border-color:var(--bernstein)}
+.burger{display:none;font:inherit;font-weight:700;color:inherit;background:none;border:2px solid var(--linie);min-height:44px;padding:0 1rem;cursor:pointer}
+
+.knopf{display:inline-block;font:inherit;font-weight:700;line-height:1.2;padding:.85rem 1.4rem;min-height:48px;background:var(--bernstein);color:var(--nacht);border:2px solid var(--bernstein);text-decoration:none;cursor:pointer}
+.knopf:hover{background:var(--knochen);border-color:var(--knochen)}
+.knopf.still{background:none;color:var(--knochen);border-color:var(--linie)}
+.knopf.still:hover{border-color:var(--knochen)}
+.meldung{color:var(--bernstein);margin:.8rem 0 0}
+.meldung:empty{display:none}
+
+/* Fichten links, Spitzbögen rechts: beide Projekte in einer Silhouette */
+.held{display:grid;padding:clamp(1.2rem,3vw,2.5rem) var(--rand) clamp(13rem,24vw,22rem);background:url(../bilder/szene.svg) center bottom/auto clamp(15rem,31vw,28rem) no-repeat}
+.held h1{font-size:clamp(3.3rem,8.6vw,7.2rem)}
+.held-text>p{font-size:1.3rem;max-width:34ch}
+.spieler{display:flex;align-items:center;gap:1.1rem;margin:1.5rem 0 .3rem}
+.spieler p{margin:0;color:var(--nebel)}
+.spieler .spieler-titel{font-weight:700;font-size:1.5rem;line-height:1.2;color:var(--knochen)}
+.play{flex:none;width:76px;height:76px;border-radius:50%;border:0;background:var(--bernstein);color:var(--nacht);cursor:pointer;display:grid;place-items:center}
+.play:hover{background:var(--knochen)}
+.play svg{width:34px;fill:currentColor}
+.i-pause,.laeuft .i-play{display:none}.laeuft .i-pause{display:inline}
+.held .held-links{margin:1.4rem 0 0}
+.held .knopf{font-size:1.15rem;background:var(--nacht);color:var(--knochen);border-color:var(--linie)}
+.held .knopf:hover{border-color:var(--knochen)}
+
+.nur-live{display:none!important}
+.live .nur-live{display:revert!important}
+.live .live-band.nur-live{display:flex!important}
+.live .nur-nicht-live{display:none!important}
+.live-band{flex-wrap:wrap;gap:1rem 2rem;align-items:center;justify-content:space-between;padding:1.5rem var(--rand);background:#7c2038}
+.live-band h2,.live-band p{margin:0}
+
+.block{padding:clamp(2.2rem,5vw,4rem) var(--rand)}
+.block+.block{border-top:1px solid var(--schiefer)}
+.alben{list-style:none;margin:1.5rem 0 0;padding:0;display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,13.5rem),1fr));gap:2rem 1.4rem}
+.alben a{display:block;color:inherit;text-decoration:none}
+.alben strong,.alben span{display:block;line-height:1.3}
+.alben strong{margin-top:.6rem;font-size:1.25rem}
+.alben a:hover strong{text-decoration:underline}
+.alben span{color:var(--nebel)}
+.cover{display:block;width:100%}
+.runenwurf{display:grid;grid-template-columns:1fr 1fr;gap:1.5rem 3rem;align-items:center;background:var(--schiefer)}
+.runen{display:flex;gap:1.2rem;font-size:3.6rem;line-height:1;color:var(--bernstein);margin-bottom:1.2rem}
+.runen span{display:inline-block}
+.wirft span{animation:wurf .5s ease-out}
+.wirft span:nth-child(2){animation-delay:.08s}.wirft span:nth-child(3){animation-delay:.16s}
+@keyframes wurf{from{transform:translateY(-1.6rem) rotate(-70deg);opacity:0}}
+
+label,legend{font-weight:700}
+label{display:block}
+input:not([type=radio],[type=checkbox]),select{display:block;width:100%;font:inherit;font-weight:400;margin-top:.3rem;padding:.65rem .8rem;min-height:48px;color:var(--knochen);background:var(--schiefer);border:2px solid var(--linie);border-radius:0}
+::placeholder{color:var(--nebel);opacity:1}
+fieldset{border:0;margin:0;padding:0;min-width:0}
+legend{padding:0;margin-bottom:.4rem}
+.wahl{display:inline-block;margin:0 .5rem .5rem 0;cursor:pointer}
+.wahl input{position:absolute;opacity:0}
+.wahl span{display:block;padding:.55rem 1.1rem;min-height:46px;border:2px solid var(--linie)}
+.wahl input:checked+span{background:var(--knochen);color:var(--nacht);border-color:var(--knochen)}
+.wahl input:focus-visible+span{outline:3px solid var(--bernstein);outline-offset:3px}
+.filter{display:flex;flex-wrap:wrap;gap:1.2rem 2.5rem;margin:1.8rem 0}
+.filter>label{flex:1 1 16rem;max-width:26rem}
+
+.zweispaltig{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,1fr);gap:2.5rem clamp(2rem,6vw,6rem);align-items:start}
+form{display:grid;gap:1.3rem;margin-top:1.6rem;max-width:38rem}
+.paar{display:grid;grid-template-columns:1fr 1fr;gap:1.3rem 1rem}
+.regeln{border-left:4px solid var(--rose);padding-left:1.1rem}
+.regeln h2{font-size:1.6rem;margin-bottom:.3rem}
+.regeln ul{margin:0;padding-left:1.1rem}
+.haken{display:flex;gap:.8rem;font-weight:400;align-items:start}
+.haken input{flex:none;width:24px;height:24px;margin:.15rem 0 0;accent-color:var(--bernstein)}
+form .knopf{justify-self:start}
+form .meldung{margin:0}
+.liste{margin:0 0 2rem;padding:0;list-style:none}
+.liste li{padding:.55rem 0;border-bottom:1px solid var(--schiefer)}
+.liste span{color:var(--nebel);display:block;line-height:1.2}
+summary{font-weight:700;padding:.8rem 0;cursor:pointer}
+details{margin-bottom:1rem}
+
+.voten{background:#7c2038;padding:1.4rem;margin:1.5rem 0 2.5rem}
+.voten p:last-child{margin:0}.voten a{color:inherit}
+kbd{font:inherit;font-weight:700;background:var(--nacht);padding:.15rem .5rem}
+.charts{list-style:none;padding:0;margin:0 0 1.5rem;max-width:52rem}
+.charts li{display:grid;grid-template-columns:2.6rem 1fr auto;gap:1rem;align-items:center;padding:.7rem 0;border-bottom:1px solid var(--schiefer)}
+.charts li>span>*{display:block;line-height:1.3}
+.charts li>span>span{color:var(--nebel)}
+.platz{font:600 2.2rem/1 "Grenze Gotisch",serif;color:var(--bernstein)}
+.wert{text-align:right}
+
+.wege{list-style:none;padding:0;margin:1.5rem 0 0;max-width:52rem}
+.wege a{display:grid;grid-template-columns:minmax(0,13rem) 1fr;gap:.1rem 1.5rem;padding:1rem 0;border-bottom:1px solid var(--linie);color:inherit;text-decoration:none}
+.wege strong{color:var(--bernstein);font-size:1.25rem}
+.wege a:hover strong{text-decoration:underline}
+.umwandler{background:var(--schiefer)}
+.umwandler label{max-width:30rem}
+.umwandler input{background:var(--nacht)}
+output{display:block;font-size:clamp(2.2rem,8vw,4rem);line-height:1.2;min-height:1.2em;margin:1.2rem 0;color:var(--bernstein);overflow-wrap:anywhere}
+
+.projekte article{display:grid;grid-template-columns:7rem 1fr;gap:2rem;padding:2rem 0;max-width:56rem}
+.projekte article+article{border-top:1px solid var(--schiefer)}
+.siegel{width:100%}
+.links a{margin-right:1.2rem;display:inline-block;padding:.4rem 0}
+
+.fuss{display:flex;flex-wrap:wrap;gap:.5rem 2rem;justify-content:space-between;padding:2rem var(--rand);border-top:1px solid var(--schiefer)}
+.fuss p{margin:0}.fuss p:last-child a{margin-right:1rem}
+
+@media(max-width:800px){
+  .js .burger{display:block}
+  .js .kopf nav{display:none;flex-basis:100%}
+  .js .kopf nav.offen{display:block}
+  .kopf ul{display:block;padding:.5rem 0 1rem}
+  .kopf nav a{padding:.75rem 0;font-size:1.3rem;border-bottom:1px solid var(--schiefer)}
+  .zweispaltig,.runenwurf{grid-template-columns:minmax(0,1fr)}
+}
+@media(max-width:520px){
+  .alben{grid-template-columns:1fr 1fr;gap:1.5rem 1rem}
+  .alben strong{font-size:1.1rem}
+  .paar{grid-template-columns:1fr}
+  .wege a{grid-template-columns:1fr}
+  .projekte article{grid-template-columns:3.6rem 1fr;gap:1.1rem}
+}
+@media(prefers-reduced-motion:reduce){*{animation:none!important}}

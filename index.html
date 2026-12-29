@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Bliskit &amp; SadHarlequin</title>
+<meta name="description" content="Nordische Balladen von Bliskit, Gothic Rock von SadHarlequin: kostenlos anhören, als MP3 laden und Songs fürs TikTok-Live wünschen.">
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#121a1c">
+<link rel="stylesheet" href="css/style.css">
+<script src="js/daten.js" defer></script>
+<script src="js/main.js" defer></script>
+</head>
+<body>
+<a class="sprung" href="#inhalt">Zum Inhalt</a>
+<div class="entwurf"><p>Gestaltungsentwurf von RicoDessau, nicht die offizielle Seite.</p><button type="button" id="live-schalter">Live-Ansicht zeigen</button></div>
+<header class="kopf">
+<a class="marke" href="index.html">Bliskit &amp; SadHarlequin</a>
+<button type="button" class="burger" aria-expanded="false" aria-controls="menue">Menü</button>
+<nav id="menue" aria-label="Hauptmenü"><ul><li><a href="musik.html">Musik</a></li><li><a href="live.html">Live</a></li><li><a href="charts.html">Charts</a></li><li><a href="community.html">Community</a></li><li><a href="ueber-uns.html">Über uns</a></li></ul></nav>
+</header>
+<main id="inhalt">
+<section class="live-band nur-live" aria-label="Jetzt live">
+<div><h2>Wir sind live</h2><p>Gerade läuft: <strong class="js-jetzt"></strong></p></div>
+<a class="knopf" href="live.html">Song wünschen</a>
+</section>
+<section class="held">
+<div class="held-text">
+<h1>Bliskit &amp; SadHarlequin</h1>
+<p>Nordische Balladen und Gothic Rock. Kostenlos anhören und als MP3 herunterladen.</p>
+<div class="spieler" id="spieler">
+<button type="button" class="play" id="play" aria-label="Abspielen"><svg viewBox="0 0 24 24" aria-hidden="true"><path class="i-play" d="M7 4l14 8-14 8z"/><path class="i-pause" d="M6 4h4v16H6zM14 4h4v16h-4z"/></svg></button>
+<div><p class="spieler-titel" id="spieler-titel"></p><p id="spieler-info"></p></div>
+</div>
+<p class="meldung" id="spieler-meldung" role="status"></p>
+<p class="held-links"><a class="knopf" href="musik.html">Alle Alben ansehen</a></p>
+</div>
+</section>
+<section class="block">
+<h2>Zum Reinhören</h2>
+<ul class="alben"><li data-kuenstler="Bliskit" data-suche="nordwinde bliskit"><a href="https://bliskit-sadharlequin.de/mediathek/"><svg class="cover" viewBox="0 0 200 200" aria-hidden="true"><rect width="200" height="200" fill="#3b4a3a"/><g fill="none" stroke="#e9b872" stroke-width="5" transform="translate(0 -22)"><path d="M86 42V128M86 42L114 62L86 82L114 104L86 128"/></g><g fill="#e9b872" text-anchor="middle" font-size="23"><text x="100" y="184">Nordwinde</text></g></svg><strong>Nordwinde</strong><span>Bliskit, 18 Titel</span></a></li><li data-kuenstler="SadHarlequin" data-suche="was die zeit uns lässt sadharlequin"><a href="https://bliskit-sadharlequin.de/mediathek/"><svg class="cover" viewBox="0 0 200 200" aria-hidden="true"><rect width="200" height="200" fill="#4a2036"/><g fill="none" stroke="#f0b6c0" stroke-width="5" transform="translate(0 -22)"><path d="M100 38L132 85L100 132L68 85ZM100 38V132M68 85H132"/></g><g fill="#f0b6c0" text-anchor="middle" font-size="23"><text x="100" y="162">Was die Zeit</text><text x="100" y="184">uns lässt</text></g></svg><strong>Was die Zeit uns lässt</strong><span>SadHarlequin, 16 Titel</span></a></li><li data-kuenstler="Klangrboda" data-suche="yggdrasils herz klangrboda"><a href="https://bliskit-sadharlequin.de/mediathek/"><svg class="cover" viewBox="0 0 200 200" aria-hidden="true"><rect width="200" height="200" fill="#1f4257"/><g fill="none" stroke="#a9d5e6" stroke-width="5" transform="translate(0 -22)"><path d="M100 38V132M84 58V112M116 58V112M68 72V98M132 72V98"/></g><g fill="#a9d5e6" text-anchor="middle" font-size="23"><text x="100" y="162">Yggdrasils</text><text x="100" y="184">Herz</text></g></svg><strong>Yggdrasils Herz</strong><span>Klangrboda, 13 Titel</span></a></li><li data-kuenstler="Bliskit" data-suche="was die glut bewahrt bliskit"><a href="https://bliskit-sadharlequin.de/mediathek/"><svg class="cover" viewBox="0 0 200 200" aria-hidden="true"><rect width="200" height="200" fill="#3b4a3a"/><g fill="none" stroke="#e9b872" stroke-width="5" transform="translate(0 -22)"><path d="M86 42V128M86 42L114 62L86 82L114 104L86 128"/></g><g fill="#e9b872" text-anchor="middle" font-size="23"><text x="100" y="162">Was die Glut</text><text x="100" y="184">bewahrt</text></g></svg><strong>Was die Glut bewahrt</strong><span>Bliskit, 18 Titel</span></a></li></ul>
+</section>
+<section class="block runenwurf">
+<div><h2>Lass die Runen wählen</h2><p>Du weißt nicht, womit du anfangen sollst? Drei Runen, ein Song.</p></div>
+<div><p class="runen" id="runen" aria-hidden="true"><span>ᚱ</span><span>ᛟ</span><span>ᚨ</span></p>
+<button type="button" class="knopf" id="werfen">Runen werfen</button><p class="meldung" id="wurf" role="status"></p></div>
+</section>
+<section class="block nur-nicht-live termin"><h2>Nächstes Live</h2><p><strong class="js-termin"></strong> auf TikTok. Wünsche kannst du schon vorher schicken.</p><a class="knopf still" href="live.html">Song wünschen</a></section>
+</main>
+<footer class="fuss">
+<p>Euch gefällt die Musik? <a href="https://bliskit-sadharlequin.de/mediathek/#media-support">Projekt freiwillig unterstützen</a></p>
+<p><a href="https://bliskit-sadharlequin.de/impressum">Impressum</a> <a href="https://bliskit-sadharlequin.de/datenschutz">Datenschutz</a></p>
+</footer>
+</body>
+</html>
