@@ -1,5 +1,7 @@
 # Bliskit
 
+**[Seite öffnen](https://raw.githack.com/ricodessau-create/Bliskit/main/index.html)** (beim ersten Mal auf „Open the page“ tippen)
+
 Gestaltungsentwurf für eine aufgeräumte Website von Bliskit & SadHarlequin, gebaut von RicoDessau. Das ist nicht die offizielle Seite: https://bliskit-sadharlequin.de
 
 ## Ansehen
